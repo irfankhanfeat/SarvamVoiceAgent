@@ -1,0 +1,184 @@
+2026-06-15 09:55:34.058 | INFO     | Configuration and Behavioral logger initialized successfully.
+2026-06-15 09:59:23.446 | INFO     | Configuration and Behavioral logger initialized successfully.
+2026-06-15 09:59:25.808 | INFO     | [AGENT BEHAVIOR] Initializing Voice Orchestrator Event Loop...
+2026-06-15 09:59:26.059 | ERROR    | [AGENT BEHAVIOR] Error inside STT loop: BaseEventLoop.create_connection() got an unexpected keyword argument 'extra_headers'
+2026-06-15 09:59:38.779 | WARNING  | [AGENT BEHAVIOR] Voice Agent workflow interrupted manually. Powering off safely.
+2026-06-15 10:00:51.745 | INFO     | Configuration and Behavioral logger initialized successfully.
+2026-06-15 10:00:53.232 | INFO     | [AGENT BEHAVIOR] Initializing Voice Orchestrator Event Loop...
+2026-06-15 10:00:54.341 | ERROR    | [AGENT BEHAVIOR] Error inside STT loop: server rejected WebSocket connection: HTTP 403
+2026-06-15 10:01:00.133 | WARNING  | [AGENT BEHAVIOR] Voice Agent workflow interrupted manually. Powering off safely.
+2026-06-15 10:02:22.400 | INFO     | Configuration and Behavioral logger initialized successfully.
+2026-06-15 10:02:23.776 | INFO     | [AGENT BEHAVIOR] Initializing Voice Orchestrator Event Loop...
+2026-06-15 10:02:23.777 | INFO     | [AGENT BEHAVIOR] Attempting handshake with Sarvam STT WebSocket...
+2026-06-15 10:02:24.011 | ERROR    | [AGENT BEHAVIOR] Error inside STT loop: server rejected WebSocket connection: HTTP 403
+2026-06-15 10:02:52.593 | WARNING  | [AGENT BEHAVIOR] Voice Agent workflow interrupted manually. Powering off safely.
+2026-06-15 10:05:25.403 | INFO     | Configuration and Behavioral logger initialized successfully.
+2026-06-15 10:05:26.894 | INFO     | [AGENT BEHAVIOR] Initializing Voice Orchestrator Event Loop...
+2026-06-15 10:05:26.894 | INFO     | [AGENT BEHAVIOR] Initializing Sarvam SDK STT Streaming connection...
+2026-06-15 10:05:27.583 | INFO     | [AGENT BEHAVIOR] Handshake Success! Sarvam STT WebSocket Connected via SDK.
+2026-06-15 10:05:27.684 | INFO     | [AGENT BEHAVIOR] Microphone active. Speak now...
+2026-06-15 10:05:27.778 | ERROR    | [AGENT BEHAVIOR] Error inside STT loop: 2 validation errors for AudioData
+data
+  Input should be a valid string, unable to parse raw data as a unicode string [type=string_unicode, input_value=b'\x02\x00\xfe\xff\x02\x0...z\x00 \x00^\x00\x9e\x00', input_type=bytes]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_unicode
+encoding
+  Input should be 'audio/wav' [type=literal_error, input_value='pcm_s16le', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/literal_error
+2026-06-15 10:05:38.510 | WARNING  | [AGENT BEHAVIOR] Voice Agent workflow interrupted manually. Powering off safely.
+2026-06-15 10:07:09.236 | INFO     | Configuration and Behavioral logger initialized successfully.
+2026-06-15 10:07:10.611 | INFO     | [AGENT BEHAVIOR] Initializing Voice Orchestrator Event Loop...
+2026-06-15 10:07:10.611 | INFO     | [AGENT BEHAVIOR] Initializing Sarvam SDK STT Streaming connection...
+2026-06-15 10:07:10.941 | INFO     | [AGENT BEHAVIOR] Handshake Success! Sarvam STT Connected via SDK.
+2026-06-15 10:07:11.048 | INFO     | [AGENT BEHAVIOR] Microphone active. Speak now...
+2026-06-15 10:07:11.228 | ERROR    | [AGENT BEHAVIOR] Error inside STT loop: AsyncSpeechToTextStreamingSocketClient.transcribe() got an unexpected keyword argument 'data'
+2026-06-15 10:07:24.667 | WARNING  | [AGENT BEHAVIOR] Voice Agent workflow interrupted manually. Powering off safely.
+2026-06-15 10:08:25.222 | INFO     | Configuration and Behavioral logger initialized successfully.
+2026-06-15 10:08:26.555 | INFO     | [AGENT BEHAVIOR] Initializing Voice Orchestrator Event Loop...
+2026-06-15 10:08:26.556 | INFO     | [AGENT BEHAVIOR] Initializing Sarvam SDK STT Streaming connection...
+2026-06-15 10:08:26.822 | INFO     | [AGENT BEHAVIOR] Handshake Success! Sarvam STT Connected via SDK.
+2026-06-15 10:08:26.928 | INFO     | [AGENT BEHAVIOR] Microphone active. Speak now...
+2026-06-15 10:08:27.019 | ERROR    | [AGENT BEHAVIOR] Error inside STT loop: 1 validation error for AudioData
+data
+  Input should be a valid string, unable to parse raw data as a unicode string [type=string_unicode, input_value=b'RIFF$\x08\x00\x00WAVEfm...xfb\xfe\xc5\xfe\xd7\xfe', input_type=bytes]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_unicode
+2026-06-15 10:08:48.495 | WARNING  | [AGENT BEHAVIOR] Voice Agent workflow interrupted manually. Powering off safely.
+2026-06-15 10:10:23.565 | INFO     | Configuration and Behavioral logger initialized successfully.
+2026-06-15 10:10:24.913 | INFO     | [AGENT BEHAVIOR] Initializing Voice Orchestrator Event Loop...
+2026-06-15 10:10:24.914 | INFO     | [AGENT BEHAVIOR] Initializing Sarvam SDK STT Streaming connection...
+2026-06-15 10:10:25.234 | INFO     | [AGENT BEHAVIOR] Handshake Success! Sarvam STT Connected via SDK.
+2026-06-15 10:10:25.329 | INFO     | [AGENT BEHAVIOR] Microphone active. Speak now...
+2026-06-15 10:10:25.417 | ERROR    | [AGENT BEHAVIOR] Error inside STT loop: 1 validation error for AudioData
+encoding
+  Input should be 'audio/wav' [type=literal_error, input_value='pcm_s16le', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/literal_error
+2026-06-15 10:10:32.637 | WARNING  | [AGENT BEHAVIOR] Voice Agent workflow interrupted manually. Powering off safely.
+2026-06-15 10:11:26.738 | INFO     | Configuration and Behavioral logger initialized successfully.
+2026-06-15 10:11:28.210 | INFO     | [AGENT BEHAVIOR] Initializing Voice Orchestrator Event Loop...
+2026-06-15 10:11:28.211 | INFO     | [AGENT BEHAVIOR] Initializing Sarvam SDK STT Streaming connection...
+2026-06-15 10:11:29.093 | INFO     | [AGENT BEHAVIOR] Handshake Success! Sarvam STT Connected via SDK.
+2026-06-15 10:11:29.192 | INFO     | [AGENT BEHAVIOR] Microphone active. Speak now...
+2026-06-15 10:11:29.277 | ERROR    | [AGENT BEHAVIOR] Error inside STT loop: 1 validation error for AudioData
+encoding
+  Input should be 'audio/wav' [type=literal_error, input_value='pcm_s16le', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/literal_error
+2026-06-15 10:11:35.019 | WARNING  | [AGENT BEHAVIOR] Voice Agent workflow interrupted manually. Powering off safely.
+2026-06-15 10:13:17.626 | INFO     | Configuration and Behavioral logger initialized successfully.
+2026-06-15 10:13:19.009 | INFO     | [AGENT BEHAVIOR] Initializing Voice Orchestrator Event Loop...
+2026-06-15 10:13:19.010 | INFO     | [AGENT BEHAVIOR] Initializing Sarvam SDK STT Streaming connection...
+2026-06-15 10:13:19.535 | INFO     | [AGENT BEHAVIOR] Handshake Success! Sarvam STT Connected via SDK.
+2026-06-15 10:13:19.625 | INFO     | [AGENT BEHAVIOR] Microphone active. Speak now...
+2026-06-15 10:15:15.039 | WARNING  | [AGENT BEHAVIOR] Voice Agent workflow interrupted manually. Powering off safely.
+2026-06-15 10:16:26.634 | INFO     | Configuration and Behavioral logger initialized successfully.
+2026-06-15 10:16:28.275 | INFO     | [AGENT BEHAVIOR] Initializing Voice Orchestrator Event Loop...
+2026-06-15 10:16:28.275 | INFO     | [AGENT BEHAVIOR] Initializing Sarvam SDK STT Streaming connection...
+2026-06-15 10:16:28.615 | INFO     | [AGENT BEHAVIOR] Handshake Success! Sarvam STT Connected via SDK.
+2026-06-15 10:16:28.718 | INFO     | [AGENT BEHAVIOR] Microphone active. Speak now...
+2026-06-15 10:16:28.718 | INFO     | [AGENT BEHAVIOR] Audio sending loop activated.
+2026-06-15 10:16:28.719 | INFO     | [AGENT BEHAVIOR] Transcript receiving loop activated.
+2026-06-15 10:16:50.311 | INFO     | [AGENT BEHAVIOR] STT Live Transcript Parsed: 'और इस में।'
+2026-06-15 10:16:50.313 | INFO     | [ORCHESTRATOR] Activating conversational response for: 'और इस में।'
+2026-06-15 10:16:50.314 | INFO     | [AGENT BEHAVIOR] Querying Sarvam LLM (sarvam-30b) for prompt: 'और इस में।'
+2026-06-15 10:16:50.694 | ERROR    | [AGENT BEHAVIOR] LLM processing broke down: 'function' object has no attribute 'create'
+2026-06-15 10:16:51.106 | INFO     | [AGENT BEHAVIOR] Sarvam TTS Streaming Channel setup complete.
+2026-06-15 10:16:51.134 | INFO     | [AGENT BEHAVIOR] Audio block conversion finalized.
+2026-06-15 10:18:53.870 | WARNING  | [AGENT BEHAVIOR] Voice Agent workflow interrupted manually. Powering off safely.
+2026-06-15 10:24:16.755 | INFO     | Configuration and Behavioral logger initialized successfully.
+2026-06-15 10:24:18.196 | INFO     | [AGENT BEHAVIOR] Initializing Voice Orchestrator Event Loop...
+2026-06-15 10:24:18.198 | INFO     | [AGENT BEHAVIOR] Initializing Sarvam SDK STT Streaming connection...
+2026-06-15 10:24:18.994 | INFO     | [AGENT BEHAVIOR] Handshake Success! Sarvam STT Connected via SDK.
+2026-06-15 10:24:19.073 | INFO     | [AGENT BEHAVIOR] Microphone active. Speak now...
+2026-06-15 10:24:19.074 | INFO     | [AGENT BEHAVIOR] Audio sending loop activated.
+2026-06-15 10:24:19.074 | INFO     | [AGENT BEHAVIOR] Transcript receiving loop activated.
+2026-06-15 10:25:22.447 | WARNING  | [AGENT BEHAVIOR] Voice Agent workflow interrupted manually. Powering off safely.
+2026-06-16 10:00:48.675 | INFO     | Configuration and Behavioral logger initialized successfully.
+2026-06-16 10:00:49.534 | INFO     | [BEHAVIOR] Multilingual STT Stream Connected.
+2026-06-16 10:00:49.662 | WARNING  | >>> AGENT ACTIVE: Start speaking in English or Hindi now...
+2026-06-16 10:00:53.001 | INFO     | [BEHAVIOR] Captured Transcript: 'Hello'
+2026-06-16 10:00:53.002 | INFO     | [BEHAVIOR] Forwarding prompt to LLM: 'Hello'
+2026-06-16 10:00:55.225 | INFO     | [BEHAVIOR] Captured Transcript: 'Hindi mein bolo'
+2026-06-16 10:00:57.528 | INFO     | [BEHAVIOR] LLM Complete Generation: 'Hello! How can I help?'
+2026-06-16 10:00:57.528 | INFO     | [BEHAVIOR] Language mapped to code: en-IN (English (India))
+2026-06-16 10:00:57.529 | INFO     | [BEHAVIOR] Forwarding prompt to LLM: 'Hindi mein bolo'
+2026-06-16 10:00:57.532 | INFO     | [BEHAVIOR] Synthesizing turn target (en-IN): 'Hello! How can I help?'
+2026-06-16 10:00:58.256 | INFO     | [BEHAVIOR] LLM Complete Generation: 'Namaste! Main aapki madad ke liye yahan hoon. Kya aapki koi specific help chahiye?'
+2026-06-16 10:00:58.257 | INFO     | [BEHAVIOR] Language mapped to code: en-IN (English (India))
+2026-06-16 10:01:00.505 | INFO     | [BEHAVIOR] Conversation turn playback finalized cleanly.
+2026-06-16 10:01:00.537 | INFO     | [BEHAVIOR] Synthesizing turn target (en-IN): 'Namaste! Main aapki madad ke liye yahan hoon. Kya aapki koi specific help chahiye?'
+2026-06-16 10:01:07.565 | INFO     | [BEHAVIOR] Conversation turn playback finalized cleanly.
+2026-06-16 10:01:10.566 | INFO     | [BEHAVIOR] Captured Transcript: 'Marathi'
+2026-06-16 10:01:10.567 | INFO     | [BEHAVIOR] Forwarding prompt to LLM: 'Marathi'
+2026-06-16 10:01:12.553 | INFO     | [BEHAVIOR] Captured Transcript: 'Hello'
+2026-06-16 10:01:13.295 | INFO     | [BEHAVIOR] LLM Complete Generation: 'हय, मी मराठीत मदत करू शकतो.'
+2026-06-16 10:01:13.295 | INFO     | [BEHAVIOR] Language mapped to code: hi-IN (Hindi (India))
+2026-06-16 10:01:13.296 | INFO     | [BEHAVIOR] Forwarding prompt to LLM: 'Hello'
+2026-06-16 10:01:13.299 | INFO     | [BEHAVIOR] Synthesizing turn target (hi-IN): 'हय, मी मराठीत मदत करू शकतो.'
+2026-06-16 10:01:17.263 | INFO     | [BEHAVIOR] Conversation turn playback finalized cleanly.
+2026-06-16 10:01:17.541 | INFO     | [BEHAVIOR] LLM Complete Generation: 'Hello! How can I help you today?'
+2026-06-16 10:01:17.542 | INFO     | [BEHAVIOR] Language mapped to code: en-IN (English (India))
+2026-06-16 10:01:17.543 | INFO     | [BEHAVIOR] Synthesizing turn target (en-IN): 'Hello! How can I help you today?'
+2026-06-16 10:01:21.149 | INFO     | [BEHAVIOR] Conversation turn playback finalized cleanly.
+2026-06-16 10:01:32.500 | INFO     | [BEHAVIOR] Captured Transcript: 'Eleven Nine'
+2026-06-16 10:01:32.501 | INFO     | [BEHAVIOR] Forwarding prompt to LLM: 'Eleven Nine'
+2026-06-16 10:01:35.172 | INFO     | [BEHAVIOR] LLM Complete Generation: 'The number 119.'
+2026-06-16 10:01:35.173 | INFO     | [BEHAVIOR] Language mapped to code: en-IN (English (India))
+2026-06-16 10:01:35.173 | INFO     | [BEHAVIOR] Synthesizing turn target (en-IN): 'The number 119.'
+2026-06-16 10:01:38.125 | INFO     | [BEHAVIOR] Conversation turn playback finalized cleanly.
+2026-06-16 10:01:47.945 | INFO     | [BEHAVIOR] Captured Transcript: 'Pinnara'
+2026-06-16 10:01:47.946 | INFO     | [BEHAVIOR] Forwarding prompt to LLM: 'Pinnara'
+2026-06-16 10:01:50.349 | INFO     | [BEHAVIOR] LLM Complete Generation: 'ಸರಿ'
+2026-06-16 10:01:50.349 | INFO     | [BEHAVIOR] Language mapped to code: en-IN (English (India))
+2026-06-16 10:01:50.350 | INFO     | [BEHAVIOR] Synthesizing turn target (en-IN): 'ಸರಿ'
+2026-06-16 10:01:52.198 | INFO     | [BEHAVIOR] Conversation turn playback finalized cleanly.
+2026-06-16 10:02:03.132 | INFO     | [BEHAVIOR] Captured Transcript: 'Thin'
+2026-06-16 10:02:03.133 | INFO     | [BEHAVIOR] Forwarding prompt to LLM: 'Thin'
+2026-06-16 10:02:08.182 | INFO     | [BEHAVIOR] LLM Complete Generation: 'I understand the word "Thin".'
+2026-06-16 10:02:08.183 | INFO     | [BEHAVIOR] Language mapped to code: en-IN (English (India))
+2026-06-16 10:02:08.183 | INFO     | [BEHAVIOR] Synthesizing turn target (en-IN): 'I understand the word "Thin".'
+2026-06-16 10:02:10.787 | INFO     | [BEHAVIOR] Conversation turn playback finalized cleanly.
+2026-06-16 10:02:31.121 | INFO     | [BEHAVIOR] Captured Transcript: 'Kasay'
+2026-06-16 10:02:31.123 | INFO     | [BEHAVIOR] Forwarding prompt to LLM: 'Kasay'
+2026-06-16 10:02:31.305 | INFO     | [BEHAVIOR] LLM Complete Generation: 'Kasay?'
+2026-06-16 10:02:31.306 | INFO     | [BEHAVIOR] Language mapped to code: en-IN (English (India))
+2026-06-16 10:02:31.306 | INFO     | [BEHAVIOR] Synthesizing turn target (en-IN): 'Kasay?'
+2026-06-16 10:02:32.598 | INFO     | [BEHAVIOR] Conversation turn playback finalized cleanly.
+2026-06-16 10:02:35.909 | INFO     | [BEHAVIOR] Captured Transcript: 'How are you?'
+2026-06-16 10:02:35.910 | INFO     | [BEHAVIOR] Forwarding prompt to LLM: 'How are you?'
+2026-06-16 10:02:40.962 | INFO     | [BEHAVIOR] LLM Complete Generation: 'I'm doing well, thank you. How can I help you?'
+2026-06-16 10:02:40.962 | INFO     | [BEHAVIOR] Language mapped to code: en-IN (English (India))
+2026-06-16 10:02:40.963 | INFO     | [BEHAVIOR] Synthesizing turn target (en-IN): 'I'm doing well, thank you. How can I help you?'
+2026-06-16 10:02:44.639 | INFO     | [BEHAVIOR] Conversation turn playback finalized cleanly.
+2026-06-16 10:02:53.354 | INFO     | [BEHAVIOR] Captured Transcript: 'Don't have switch language'
+2026-06-16 10:02:53.355 | INFO     | [BEHAVIOR] Forwarding prompt to LLM: 'Don't have switch language'
+2026-06-16 10:02:56.307 | INFO     | [BEHAVIOR] LLM Complete Generation: 'Okay, I will continue in English.'
+2026-06-16 10:02:56.307 | INFO     | [BEHAVIOR] Language mapped to code: en-IN (English (India))
+2026-06-16 10:02:56.308 | INFO     | [BEHAVIOR] Synthesizing turn target (en-IN): 'Okay, I will continue in English.'
+2026-06-16 10:02:59.515 | INFO     | [BEHAVIOR] Conversation turn playback finalized cleanly.
+2026-06-16 10:03:04.456 | INFO     | [BEHAVIOR] Captured Transcript: 'No, no, Telugu, Telugu mein bola'
+2026-06-16 10:03:04.456 | INFO     | [BEHAVIOR] Forwarding prompt to LLM: 'No, no, Telugu, Telugu mein bola'
+2026-06-16 10:03:55.231 | INFO     | [BEHAVIOR] Captured Transcript: 'Bolo bhai kuch to bolo Hindi'
+2026-06-16 10:03:55.232 | INFO     | [BEHAVIOR] Forwarding prompt to LLM: 'Bolo bhai kuch to bolo Hindi'
+2026-06-16 10:03:55.899 | INFO     | [BEHAVIOR] LLM Complete Generation: 'नमस्ते! मैं आपकी हिंदी में बात करने के लिए तैयार हूं। आप क्या पूछना चाहेंगे?'
+2026-06-16 10:03:55.900 | INFO     | [BEHAVIOR] Language mapped to code: hi-IN (Hindi (India))
+2026-06-16 10:03:55.900 | INFO     | [BEHAVIOR] Synthesizing turn target (hi-IN): 'नमस्ते! मैं आपकी हिंदी में बात करने के लिए तैयार हूं। आप क्या पूछना चाहेंगे?'
+2026-06-16 10:04:02.876 | INFO     | [BEHAVIOR] Conversation turn playback finalized cleanly.
+2026-06-16 10:04:05.165 | INFO     | [BEHAVIOR] Captured Transcript: 'App count'
+2026-06-16 10:04:05.166 | INFO     | [BEHAVIOR] Forwarding prompt to LLM: 'App count'
+2026-06-16 10:04:06.209 | INFO     | [BEHAVIOR] Captured Transcript: 'Okay'
+2026-06-16 10:04:07.471 | INFO     | [BEHAVIOR] LLM Complete Generation: 'Which app count are you interested in? The number of apps on your phone or the total number in an app store?'
+2026-06-16 10:04:07.472 | INFO     | [BEHAVIOR] Language mapped to code: en-IN (English (India))
+2026-06-16 10:04:07.472 | INFO     | [BEHAVIOR] Forwarding prompt to LLM: 'Okay'
+2026-06-16 10:04:07.476 | INFO     | [BEHAVIOR] Synthesizing turn target (en-IN): 'Which app count are you interested in? The number of apps on your phone or the total number in an app store?'
+2026-06-16 10:04:16.039 | INFO     | [BEHAVIOR] Conversation turn playback finalized cleanly.
+2026-06-16 10:04:18.566 | INFO     | [BEHAVIOR] Captured Transcript: 'Who are you? Who are you? Who are you speaking?'
+2026-06-16 10:04:18.568 | INFO     | [BEHAVIOR] Forwarding prompt to LLM: 'Who are you? Who are you? Who are you speaking?'
+2026-06-16 10:04:19.353 | INFO     | [BEHAVIOR] LLM Complete Generation: 'I am an instant voice assistant designed to help you with questions and tasks. I speak in the same language you use to communicate with me.'
+2026-06-16 10:04:19.353 | INFO     | [BEHAVIOR] Language mapped to code: en-IN (English (India))
+2026-06-16 10:04:19.354 | INFO     | [BEHAVIOR] Synthesizing turn target (en-IN): 'I am an instant voice assistant designed to help you with questions and tasks. I speak in the same language you use to communicate with me.'
+2026-06-16 10:04:28.621 | INFO     | [BEHAVIOR] Conversation turn playback finalized cleanly.
+2026-06-16 10:04:33.219 | INFO     | [BEHAVIOR] Captured Transcript: 'Okay, go, go home, bye.'
+2026-06-16 10:04:33.220 | INFO     | [BEHAVIOR] Forwarding prompt to LLM: 'Okay, go, go home, bye.'
+2026-06-16 10:04:36.108 | INFO     | [BEHAVIOR] LLM Complete Generation: 'Understood. I'm leaving.'
+2026-06-16 10:04:36.108 | INFO     | [BEHAVIOR] Language mapped to code: en-IN (English (India))
+2026-06-16 10:04:36.109 | INFO     | [BEHAVIOR] Synthesizing turn target (en-IN): 'Understood. I'm leaving.'
+2026-06-16 10:04:38.727 | INFO     | [BEHAVIOR] Conversation turn playback finalized cleanly.
+2026-06-16 10:04:40.748 | WARNING  | Voice Agent shutdown clean.
